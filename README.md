@@ -1,3 +1,5 @@
+![Project Banner](screenshots/banner.png)
+
 # AWS EC2 + NGINX + DNS Hosting Project
 
 ## Project Overview
@@ -53,7 +55,6 @@ Screenshot:
 SSH was used to connect to the instance.
 
 Example command:
-
 ```
 ssh -i "my-key.pem" ec2-user@EC2-PUBLIC-IP
 ```
