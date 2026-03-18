@@ -46,9 +46,7 @@ Security Group Rules:
 
 Screenshot:
 
-![EC2 Instance](screenshots/01-ec2-instance.png)
-
----
+![EC2 Instance](screenshots/01-ec2-instance-launch.png)
 
 # Step 2: Connect to EC2
 
@@ -61,7 +59,7 @@ ssh -i "my-key.pem" ec2-user@EC2-PUBLIC-IP
 
 Screenshot:
 
-![SSH Connection](screenshots/03-ssh-connection.png)
+![SSH Connection](screenshots/05-ssh-login.png)
 
 ---
 
@@ -78,7 +76,7 @@ sudo systemctl start nginx
 
 Screenshot:
 
-![NGINX Installation](screenshots/04-nginx-installation.png)
+![NGINX Installation](screenshots/06-install-nginx.png)
 
 ---
 
@@ -94,7 +92,7 @@ http://EC2-PUBLIC-IP
 
 Screenshot:
 
-![NGINX Running](screenshots/05-nginx-running.png)
+![NGINX Running](screenshots/07-running-nginx.png)
 
 ---
 
@@ -112,7 +110,7 @@ Value: EC2 Public IP
 
 Screenshot:
 
-![DNS Record](screenshots/06-dns-record.png)
+![DNS Record](screenshots/10-domain-working.png)
 
 ---
 
@@ -128,7 +126,7 @@ http://nginx.yourdomain.com
 
 Screenshot:
 
-![Domain Working](screenshots/07-domain-loading-nginx.png)
+![Domain Working](screenshots/09-nginx-final.png)
 
 ---
 
